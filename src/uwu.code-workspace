@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "../../uwu"
+		},
+		{
+			"name": "Ejemplo_SPI",
+			"path": "../../Ejemplo_SPI"
+		},
+		{
+			"name": "UART",
+			"path": "../../UART"
+		},
+		{
+			"name": "Laboratorio3",
+			"path": ".."
+		},
+		{
+			"name": "PRUEBA1_CNC",
+			"path": "../../PRUEBA1_CNC"
+		},
+		{
+			"name": "Quiz_2",
+			"path": "../../Quiz_2"
+		}
+	],
+	"settings": {}
+}
